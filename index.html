@@ -306,7 +306,7 @@
         }
         const aiReply = data?.candidates?.[0]?.content?.parts?.[0]?.text || "No response text returned.";
         return respond(aiReply.replace(/\*/g, ""));
-      } catch (err) {
+      CONFIG.model = "gemini-3.5-flash-lite";} catch (err) {
         return respond("Fetch Error: " + err.message);
       }
     }
